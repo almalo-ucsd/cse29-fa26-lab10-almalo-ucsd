@@ -10,4 +10,6 @@ From about twenty years ago. He was **ruthless**...! He was **dangerous**...! an
 
 He had the reputation of committing heists using only his _bare hands_! But sadly, like all the greats, El Macho was gone too soon. He died in the most **macho** way possible -- riding a shark with 250 pounds of dynamite strapped to his chest, into the mouth of an active volcano!
 
+![App Demo](el-macho-riding-shark.gif)
+
 **It was glorious!**
